@@ -1,0 +1,10 @@
+{
+  "mode": "demo",
+  "midtones": 6,
+  "saturation": 0.988,
+  "eye_blend": 0.60,
+  "pip_eye_blend": 0.18,
+  "accent_rgb": "FFDD61",
+  "caption_lift": 5,
+  "lufs": -15.7
+}

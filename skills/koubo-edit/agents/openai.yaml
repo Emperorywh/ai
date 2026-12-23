@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播精剪"
+  short_description: "本地精剪中文口播，支持多段合剪、演示画中画、原声修补和双语字幕"
+  default_prompt: "用 $koubo-edit 精剪当前目录的口播，按实录选条，有演示分镜时按讲解切换全屏和圆形小窗，验收后只交付一份带中英字幕的成片。"
