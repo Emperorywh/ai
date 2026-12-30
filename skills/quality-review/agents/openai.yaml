@@ -1,0 +1,4 @@
+interface:
+  display_name: "独立质量评审"
+  short_description: "依据实物和原始目标评审方案、游戏与成片，区分已验证问题、体验判断和待验证假设"
+  default_prompt: "请用 $quality-review 独立评审当前版本，说明最影响体验的问题、证据和最小验证办法，暂不修改。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求分析与任务书"
+  short_description: "把创意、参考材料和已确认决定整理成有边界、可验收的开发或制作任务书"
+  default_prompt: "请用 $creative-brief 梳理这份材料，区分已确认和待定内容，给我一份可复制给新会话的任务书。"
